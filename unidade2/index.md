@@ -12,6 +12,10 @@ css: '/assets/css/custom-styles.css'
 
 [Aula 7: protótipos](slides/7-prototipos.pdf)
 
+[Aula 8A: design UI — padrões, navegação e layout](slides/8A-design-ui.pdf)
+
+<!-- [Aula 8B: design UI — visual, formulários, ações e síntese](slides/8B-design-ui.pdf) -->
+
 
 ## Oficinas
 

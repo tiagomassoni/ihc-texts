@@ -25,14 +25,14 @@ Leitura:
 * [Jakob Nielsen, First Rule of Usability? Don't Listen to Users (NN/g, 2001)](https://www.nngroup.com/articles/first-rule-of-usability-dont-listen-to-users/), em inglês, quatro páginas
 * Rob Fitzpatrick, *The Mom Test*, capítulo 1. Texto no slack.
 
-## Dinâmica 3. Laws of UX
+## Dinâmica 3. Dark patterns e ética no design
 
-Aula 11, 19 de outubro. Leitura a divulgar.
+16 de novembro. Leitura a divulgar.
 
-## Dinâmica 4. Dark patterns e ética no design
+Leitura:
 
-Aula 18, 16 de novembro. Leitura a divulgar.
 
-## Dinâmica 5. IA como avaliadora de usabilidade
 
-Aula 25, 10 de dezembro. Leitura a divulgar.
+## Dinâmica 4. IA como avaliadora de usabilidade
+
+Aula 25, em fevereiro. Leitura a divulgar.
