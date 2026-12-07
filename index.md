@@ -46,11 +46,13 @@ Grupos de 5 a 6 pessoas devem ser formados para o projeto da disciplina, que ser
 
 [Especificação: Entrega 2](https://docs.google.com/document/d/1tt5k4qvD62Rhd_RoHRj9cQGF4PzPmvuzluPy8akgBCA/edit?usp=sharing)
 
+[Especificação: Entrega 3](https://docs.google.com/document/d/1VEZ0TY6gCzy7nu-JE6081WaeQSil6Ylo4oiTxjLfT4Y/edit?usp=sharing)
+
 [Grupos do Projeto](https://docs.google.com/spreadsheets/d/e/2PACX-1vSQCQ0TKenELkO6vsrXgGCFsYKY8sBYfl7Xd1hsyxDA1ZWccRooD8oLUK9Yuh8P8lXEwHKW3aj97YTz/pubhtml)
 
 [Avaliação da Atividade 1](https://docs.google.com/spreadsheets/d/e/2PACX-1vRnGrVojyQPC20m-e0NFIjqYcXCH6aQcjuMT8g3SQjEvvfV0b_OVzLhhNCMgbjkD1_kyZcb3eQVOsaq/pubhtml?gid=893229292&single=true)
 
-[Avaliação da Atividade 2]()
+[Avaliação da Atividade 2](https://docs.google.com/spreadsheets/d/e/2PACX-1vQuvGFUHgFEa1jxpTuEEKG97PDWVXAkWsq6bvC5kjLmBJjhYdD34jzLxVJs2gQTW5I87xugkRURmJbY/pubhtml?gid=893229292&single=true)
 
 [Avaliação da Atividade 3]()
 
